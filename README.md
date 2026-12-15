@@ -36,6 +36,8 @@ NAS 오퍼월은 `Android`, `iOS`, `Unity` 를 지원합니다.
 - [전체 업데이트 목록 보기](https://github.com/mafin-global/nas-offerwall-ios/blob/master/docs/Update.md)
 
 ### `Android SDK 업데이트`
+- `v2.0.9`
+  - 연락처 권한(READ_CONTACTS)을 사용하지 않도록 수정되었습니다.
 - `v2.0.8`
   - 특정 환경 지원을 위해 수정되었습니다. (일반적인 환경은 업데이트 불필요)
 - `v2.0.7`
